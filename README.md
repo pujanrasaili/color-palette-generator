@@ -1,23 +1,23 @@
-# 🎨 Color Palette Generator
+# Color Palette Generator
 
 A beautiful, minimal web app for generating color palettes based on color theory. Pick a base color, choose a harmony mode, and instantly get palettes you can copy as hex codes or export as CSS variables.
 
-## ✨ Features
+## Features
 
 - **5 Harmony Modes** — Analogous, Complementary, Triadic, Split-Complementary, Tetradic
 - **Random Mode** — generate a surprise palette with one click
 - **Adjustable count** — 3 to 8 colors per palette
-- **🖼️ Image Color Extraction** — drag & drop any image to extract dominant colors using k-means clustering
-- **💾 Save Favorites** — save palettes and access them anytime (stored in localStorage)
+- **Image Color Extraction** — drag & drop any image to extract dominant colors using k-means clustering
+- **save Favorites** — save palettes and access them anytime (stored in localStorage)
 - **Click to copy** — click any swatch to copy its hex code
 - **Copy all** — grab all hex codes at once
 - **Export as CSS** — generates ready-to-use CSS custom properties
 
-## 🚀 Live Demo
+## Live Demo
 
 [View Demo](https://your-username.github.io/color-palette-generator)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 color-palette-generator/
@@ -42,14 +42,14 @@ npx serve .
 python -m http.server 8080
 ```
 
-## 🌐 Deploy to GitHub Pages
+## Deploy to GitHub Pages
 
 1. Push to GitHub
 2. Go to **Settings → Pages**
 3. Set source to `main` branch, `/ (root)`
 4. Your site is live at `https://your-username.github.io/color-palette-generator`
 
-## 🎨 Color Theory Modes
+## Color Theory Modes
 
 | Mode | Description |
 |------|-------------|
@@ -60,9 +60,9 @@ python -m http.server 8080
 | Tetradic | Four colors forming a rectangle |
 | Random | Surprise me! |
 
-## 📄 License
+## License
 
 MIT — free to use and modify.
 
-## 👨‍💻 Author
+## Author
 **Pujan Rasaili**
