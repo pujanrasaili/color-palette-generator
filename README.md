@@ -27,7 +27,7 @@ color-palette-generator/
 └── README.md     # You're here
 ```
 
-## 🛠️ How to Run Locally
+## How to Run Locally
 
 ```bash
 git clone https://github.com/your-username/color-palette-generator.git
