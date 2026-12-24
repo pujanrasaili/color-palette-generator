@@ -15,7 +15,7 @@ A beautiful, minimal web app for generating color palettes based on color theory
 
 ## Live Demo
 
-[View Demo](https://your-username.github.io/color-palette-generator)
+[View Demo](https://pujanrasaili.github.io/color-palette-generator)
 
 ## Project Structure
 
@@ -30,7 +30,7 @@ color-palette-generator/
 ## How to Run Locally
 
 ```bash
-git clone https://github.com/your-username/color-palette-generator.git
+git clone https://github.com/pujanrasaili/color-palette-generator.git
 cd color-palette-generator
 # Open index.html in your browser — no build step needed!
 ```
@@ -46,8 +46,8 @@ python -m http.server 8080
 
 1. Push to GitHub
 2. Go to **Settings → Pages**
-3. Set source to `main` branch, `/ (root)`
-4. Your site is live at `https://your-username.github.io/color-palette-generator`
+3. Set source to the `master` branch, `/ (root)`
+4. Your site is live at `https://pujanrasaili.github.io/color-palette-generator`
 
 ## Color Theory Modes
 
